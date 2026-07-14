@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1373
+slug  : the-living-core
+seal  : d870ad403188a613f99e9f0af73610f25bf1a63aba46f46bdb392b64709de001
+prev  : 1aa6f7dccfc5d2a6b72d512e433bf7914562cafa1ecf0a8af64591e5e9c78490
+link  : 624ff2a1b3bfd23ccfb48ac973113a7b8ce2322091d81bfd9aafae1af389f4bf
+head  : 41f029ee4eaa0042c67040dc5927434f8e8446341839c86b6a09d79c5fbf30da
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
